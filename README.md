@@ -1,16 +1,16 @@
-## Hi there 👋
+# AI App Audits & Rescues
 
-<!--
-**louis-gab-debug/louis-gab-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help non-technical founders ship apps built with **Lovable, Bolt, and Cursor**.
 
-Here are some ideas to get you started:
+These tools get you to 80% — I handle the 20% that keeps you from launching:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔒 **Security audits** — RLS policies, exposed keys, auth flaws (most AI-generated apps have critical holes)
+- 🐛 **Bug fixes & stabilization** — the errors you can't debug yourself
+- 🏗️ **Refactoring** — so adding features stops breaking everything
+- 🚀 **Launch readiness** — from "almost done" to actually live
+
+**Stack:** Next.js · React · Supabase · TypeScript — the exact stack these tools generate.
+
+**How it works:** 48h audit → detailed report → fixed-price repair plan.
+
+📩 Contact: louis.gab.debug@gmail.com
